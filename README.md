@@ -1,1 +1,6 @@
-# old_cord
+@import url("https://milbits.github.io/oldcord/src/components/vars.css");
+@import url("https://milbits.github.io/oldcord/src/components/color.css");
+@import url("https://milbits.github.io/oldcord/src/components/imgs.css");
+@import url("https://milbits.github.io/oldcord/src/components/other.css");
+@import url("https://milbits.github.io/oldcord/src/components/profile.css");
+@import url("https://raw.githubusercontent.com/spyrmam/discord/refs/heads/main/README.md");
